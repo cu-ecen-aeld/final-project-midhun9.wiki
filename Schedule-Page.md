@@ -1,1 +1,1 @@
-Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Project-Overview) for the project schedule.
+Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Final-Project-Assignment-Schedule-Page) for the project schedule.
