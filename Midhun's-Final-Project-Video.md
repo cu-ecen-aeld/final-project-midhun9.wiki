@@ -4,7 +4,7 @@ This page provides an overview of Midhun's contribution to the AESD Final Projec
 
 # Video Outline
 
-Link to the Video: Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Venkat's-Final-Project-Video)
+Link to the Video: Click [here](https://drive.google.com/drive/folders/1Fp4UDTQmmplp46X-0QSFszK_pl09clTV?usp=sharing)
 
 ## Challenges
 
