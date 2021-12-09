@@ -11,6 +11,7 @@ The video demonstrates:
 * Execution of program, demonstrating the client and server socket connection is successful
 * Display of Temperature Values received from Server updating on LCD continuously
 * Verifying the LED connected to the client is turned on/off based on a set threshold temperature value
+* Contributions from Midhun to the final project and Challenges faced while implementing the project
 
 ## Challenges
 
